@@ -1,0 +1,9 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQLite transient files
+*.db-journal
+*.db-wal
+*.db-shm
